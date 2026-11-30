@@ -194,3 +194,18 @@ footer a { color: var(--muted); }
   .call img { max-width: 16rem; }
   .gallery { grid-template-columns: 1fr; }
 }
+
+/* Codes page: full-width block under a code entry */
+.code-extra { grid-column: 1 / -1; }
+.code-extra h4 { font: 700 1.1rem/1.3 var(--display); margin: 1.6rem 0 .4rem; }
+.code-extra > p { color: var(--muted); max-width: 52rem; }
+.wakes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0 .4rem; }
+.wakes figure { margin: 0; }
+.wakes img { width: 100%; display: block; }
+.wakes figcaption { color: var(--muted); font-size: .9rem; text-align: center; }
+.wakes figcaption b { color: var(--fg); margin-right: .3rem; }
+.legend { font-size: .85rem; }
+.sw { display: inline-block; width: .9em; height: .9em; border-radius: 2px; vertical-align: -.1em; margin-left: .5em; }
+.valid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem; margin: 1rem 0; }
+.valid img { background: #fff !important; }
+@media (max-width: 48rem) { .wakes { grid-template-columns: repeat(2, minmax(0, 1fr)); } .valid { grid-template-columns: 1fr; } }
