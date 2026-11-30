@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Codes — Francesco Picella</title>
+<meta content="Open-source codes by Francesco Picella: an implicit Navier slip boundary condition for Nek5000 (archived on Zenodo and HAL), tools in Basilisk, and the original partial-slip implementation of JFM 2019." name="description"/>
+<meta content="Francesco Picella" name="author"/>
+<meta content="dark" name="color-scheme"/>
+<meta content="#0f1115" name="theme-color"/>
+<link href="https://francescopicella.com/codes.html" rel="canonical"/>
+<meta content="Codes — Francesco Picella" property="og:title"/>
+<meta content="https://francescopicella.com/codes.html" property="og:url"/>
+<meta content="https://francescopicella.com/assets/img/portrait.jpg" property="og:image"/>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,500;0,600;0,700;1,500&amp;family=Inter+Tight:wght@500;600;700&amp;family=Caveat:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="assets/style.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="bar wrap" id="top"><a class="brand" href="index.html">Francesco Picella</a><nav aria-label="Pages"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a aria-current="page" href="codes.html">Codes</a><a href="news.html">News</a><a href="talks.html">Talks &amp; media</a><a href="teaching.html">Teaching</a><a href="positions.html">Open positions</a></nav></header>
+
+<main class="wrap">
+<h1 class="page-title">Codes</h1>
+<p class="lede">The codes behind the papers, open and archived so that the results can be checked and reused. Each entry says how to cite it.</p>
+<section id="codes">
+<article class="pub" id="nek5000-navier-slip">
+<figure class="thumb"><img alt="Stability diagram of the 2D wake of a slippery cylinder: Nek5000 with the Navier slip condition against Legendre et al. 2009" loading="lazy" src="assets/img/nek-navier-slip-legendre.png"/></figure>
+<div>
+<h3><a href="https://github.com/fpicella/nek5000-navier-slip">nek5000-navier-slip — Navier slip on curved walls in Nek5000</a> <span class="badge">v1.0.0 · 2026</span></h3>
+<p>An implicit Navier (partial-slip) boundary condition for the spectral-element code <a href="https://github.com/Nek5000/Nek5000">Nek5000</a>, <b>exact on curved walls</b>, also ported to <a href="https://github.com/nekStab/nekStab">nekStab</a> (base flows, eigenmodes, DNS). It comes with a user's guide, a ready-to-run 2D cylinder case, a verification suite against exact solutions, and a full comparison with Legendre, Lauga &amp; Magnaudet (2009) — the figure on the left. It is the code of the <a href="research.html#ushs">U-SHS</a> work on slippery cylinders.</p>
+<p class="cite"><b>Picella F.</b>, <i>nek5000-navier-slip: an implicit Navier slip boundary condition on curved walls for Nek5000</i>, version 1.0.0, Zenodo (2026). <a href="https://doi.org/10.5281/zenodo.24685674">doi:10.5281/zenodo.24685674</a> · <a href="https://doi.org/10.5281/zenodo.24685673">all versions</a> · <a href="https://github.com/fpicella/nek5000-navier-slip">GitHub</a> · <a href="https://fpicella.github.io/nek5000-navier-slip/">validation figures</a> · <a href="https://github.com/fpicella/nek5000-navier-slip/blob/main/doc/user_guide.pdf">user's guide</a> · <!-- TODO: HAL id once moderation is done --><a href="https://hal.science/search/index/?q=nek5000-navier-slip">HAL</a> <span class="muted">(deposit in moderation)</span></p>
+<p class="cite muted" style="margin-top:.8rem">The case files, scripts, tests, documentation and user's guide were prepared with the help of Anthropic's Claude Opus 5.5; I designed the method, checked all results and take full responsibility for the content.</p>
+</div>
+</article>
+<article class="pub" id="basilisk">
+<figure class="thumb"><img alt="Fingering instability of a suspension of microswimmers simulated with Basilisk" loading="lazy" src="assets/img/basilisk-fingering-poster.jpg"/></figure>
+<div>
+<h3><a href="https://basilisk.fr/sandbox/fpicella/README">My sandbox on basilisk.fr</a></h3>
+<p>Building blocks for the stability of coupled flows, written in <a href="https://basilisk.fr/">Basilisk</a> with my students: microswimmers and active suspensions, selective frequency damping, Navier slip and Robin conditions on embedded walls, two-phase flows on embedded boundaries. Every file is a documented, runnable page. More on the <a href="research.html#basilisk">Research</a> page.</p>
+<p class="cite"><a href="https://basilisk.fr/sandbox/fpicella/README">basilisk.fr/sandbox/fpicella</a> · students' sandboxes on the <a href="positions.html#alumni">alumni</a> page</p>
+</div>
+</article>
+<article class="pub" id="jfm2019-slip">
+<figure class="thumb"><img alt="" loading="lazy" src="assets/pubs/2019-jfm-slip.jpg"/></figure>
+<div>
+<h3><a href="https://doi.org/10.1017/jfm.2019.740">Where it started: partial slip in Nek5000 (JFM 2019)</a></h3>
+<p>The slip-length boundary condition was first implemented in Nek5000 for this paper, on the flat walls of a channel, to follow how slip changes the paths to turbulence. The implementation is described in the paper and its supplementary material; nek5000-navier-slip above extends it to curved walls.</p>
+<p class="cite"><b>Picella F.</b>, Robinet J.-Ch., Cherubini S., Laminar–turbulent transition in channel flow with superhydrophobic surfaces modelled as a partial slip wall, <i>Journal of Fluid Mechanics</i> 881, 462–497 (2019). <a href="https://doi.org/10.1017/jfm.2019.740">doi</a> · <a href="https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/laminarturbulent-transition-in-channel-flow-with-superhydrophobic-surfaces-modelled-as-a-partial-slip-wall/AC4FCE30578593D42FA2A6D43E076233#supplementary-materials-tab">supplementary material</a> · <a href="https://sam.ensam.eu/bitstream/10985/17895/7/DYNFLUID_JFM_2019_PICELLA.pdf">open copy</a> · <a href="publications.html#jfm2019">in Publications</a></p>
+</div>
+</article>
+</section>
+<p class="muted">This page was prepared with the help of Anthropic's Claude Opus 5.5. Questions about the codes: <a href="index.html#contact">contact</a>.</p>
+</main>
+<footer class="wrap"><p>© 2026 Francesco Picella · Institut ∂'Alembert, Sorbonne Université</p><p><a href="index.html#contact">contact</a> · <a href="#top">top ↑</a> · <a href="https://github.com/fpicella/fpicella.github.io">source</a></p></footer>
+</body>
+</html>

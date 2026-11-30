@@ -7,6 +7,7 @@ Personal website of Francesco Picella. Plain HTML + CSS, no build step, served b
 |---|---|
 | `index.html` | Home: hero, research teasers, the three latest news, join, contact |
 | `research.html` | Research: Bioconvection, Artificial active matter, Underwater superhydrophobic surfaces (TARAS), Stability of coupled flows, Tools in Basilisk |
+| `codes.html` | Codes: one `<article class="pub">` per code (nek5000-navier-slip, Basilisk sandbox, JFM 2019 origin) |
 | `publications.html` | Publications (one `<article class="pub">` per paper; anchors like `#jfm2022` are linked from the research page) |
 | `news.html` | All news, newest first (copy the three most recent to `index.html`) |
 | `talks.html` | Talks, videos, pictures from the road |
