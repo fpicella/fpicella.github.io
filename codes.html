@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>Codes — Francesco Picella</title>
-<meta content="Open-source codes by Francesco Picella: an implicit Navier slip boundary condition for Nek5000 (archived on Zenodo and HAL), tools in Basilisk, and the original partial-slip implementation of JFM 2019." name="description"/>
+<meta content="Open-source codes by Francesco Picella: fcm_c99, a force-coupling solver for agent-resolved simulations of microswimmer suspensions; an implicit Navier slip boundary condition for Nek5000 (archived on Zenodo and HAL), tools in Basilisk, and the original partial-slip implementation of JFM 2019." name="description"/>
 <meta content="Francesco Picella" name="author"/>
 <meta content="dark" name="color-scheme"/>
 <meta content="#0f1115" name="theme-color"/>
@@ -25,6 +25,15 @@
 <h1 class="page-title">Codes</h1>
 <p class="lede">The codes behind the papers, open and archived so that the results can be checked and reused. Each entry says how to cite it.</p>
 <section id="codes">
+<article class="pub" id="fcm_c99">
+<figure class="thumb"><img alt="CHLAMY project logo: swimming cells gather under a free surface and sink together in a plume, while single cells swim back up around it" loading="lazy" src="assets/img/chlamy-logo-dark.webp" style="background:none"/></figure>
+<div>
+<h3><a href="https://github.com/fpicella/fcm_c99">fcm_c99 — agent-resolved simulations of microswimmer suspensions</a> <span class="badge">v0.1.0 · 2026</span></h3>
+<p>A force-coupling method (FCM) Stokes solver, written in standard C99, for <b>large numbers of swimming cells</b> coupled through the flow they create, in a horizontally periodic layer bounded by a rigid bottom and a free surface (or a rigid lid). The cells are point squirmers that swim, sink, are turned by gravity (gyrotaxis) and are dispersed by rotational noise; passive rigid spheres are also available. It runs with OpenMP and MPI and comes with a user's guide (equations, method, validation, parallel performance), a validation suite against analytical results (Hasimoto, Brenner, Batchelor, Blake, Berke <i>et al.</i>) and against the continuum model of Ghorai &amp; Hill (1999), and an example of bioconvection. It is the code of the agent-resolved <a href="research.html#bioconvection">bioconvection</a> work, part of the CHLAMY project (<i>Collective Hydrodynamics of Living Active Microswimmers and their sYnthetic twin</i>).</p>
+<p class="cite"><b>Picella F.</b>, <i>fcm_c99: a force-coupling Stokes solver for suspensions of point squirmers in a slab</i>, version 0.1.0, Zenodo (2026). <!-- TODO: Zenodo DOI once the release is archived --><span class="muted">(DOI to come)</span> · <a href="https://github.com/fpicella/fcm_c99">GitHub</a> · <a href="https://github.com/fpicella/fcm_c99/blob/main/doc/user_guide.pdf">user's guide</a></p>
+<p class="cite muted" style="margin-top:.8rem">The code, tests and documentation were prepared with the help of Anthropic's Claude Opus 5.5; I designed the model and the method, checked the results and take full responsibility for the content.</p>
+</div>
+</article>
 <article class="pub" id="nek5000-navier-slip">
 <figure class="thumb"><img alt="Three-dimensional wake of a no-slip cylinder at Re = 400: vortex loops of modes A and B wrapped around the shed rollers" loading="lazy" src="assets/img/wake-re400-kn0.webp" style="background:none"/></figure>
 <div>
